@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>İletişim | NİDSON Seramik Atölyesi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="container navbar">
+      <a href="index.html" class="brand-logo">NİDSON <span>SERAMİK ATÖLYESİ</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Ana Sayfa</a></li>
+        <li><a href="hakkimizda.html">Hakkımızda</a></li>
+        <li><a href="egitimler.html">Eğitimler</a></li>
+        <li><a href="koleksiyon.html">Koleksiyon</a></li>
+        <li><a href="iletisim.html" class="active">İletişim</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <h1>İletişim &amp; Atölye Bilgileri</h1>
+        <p>Özel seramik siparişleri, kurumsal çalışmalar ve sorularınız için doğrudan bizimle iletişime geçebilirsiniz.</p>
+      </div>
+    </section>
+
+    <section class="section container">
+      <div class="info-banner">
+        <p>Atölye dersleri ve workshoplar için <strong>kayıt oluşturma işlemleri Eğitimler sayfasında</strong> yer almaktadır.</p>
+        <a href="egitimler.html#kayit-formu" class="btn btn-primary">Eğitimler &amp; Kayıt Formu</a>
+      </div>
+
+      <div class="grid-2" style="align-items: start;">
+        <div>
+          <h2 style="font-size:2.3rem; color:var(--brown-dark); margin-bottom:1.25rem;">Kurucular &amp; Doğrudan İletişim</h2>
+
+          <div class="person-card">
+            <h4>Songül Aktürk</h4>
+            <span class="person-role">Kurucu Ortak &amp; Seramik Tasarımcısı</span>
+            <p><strong>Telefon:</strong> +90 (553) 948 60 47</p>
+            <p><strong>E-posta:</strong> nidson39@gmail.com</p>
+          </div>
+
+          <div class="person-card">
+            <h4>Nida Topcu</h4>
+            <span class="person-role">Kurucu Ortak &amp; Atölye Eğitmeni</span>
+            <p><strong>Telefon:</strong> +90 (546) 660 82 50</p>
+            <p><strong>E-posta:</strong> nidson39@gmail.com</p>
+          </div>
+
+          <div style="margin-top:1.75rem;">
+            <p style="margin-bottom:0.6rem;"><strong>Genel Atölye E-posta:</strong> <span style="color:var(--text-muted);">iletisim@nidsonseramik.com</span></p>
+            <p style="margin-bottom:0.6rem;"><strong>Atölye Adresi:</strong> <span style="color:var(--text-muted);">Atatürk Üniversitesi Yerleşkesi Yakını, Zanaat Sok. No: 14, Yakutiye / Erzurum</span></p>
+            <p><strong>Çalışma Saatleri:</strong> <span style="color:var(--text-muted);">Salı – Pazar: 10:00 – 19:00</span></p>
+          </div>
+        </div>
+
+        <form class="form-box" onsubmit="event.preventDefault(); alert('Mesajınız NİDSON Seramik Atölyesi ekibine (Songül Aktürk & Nida Topcu) iletildi!'); this.reset();">
+          <h3 style="font-size:1.85rem; color:var(--brown-dark); margin-bottom:1.25rem;">Bize Mesaj Gönderin</h3>
+          <div class="form-group">
+            <label for="isim">Adınız Soyadınız</label>
+            <input type="text" id="isim" required placeholder="Adınız Soyadınız">
+          </div>
+          <div class="form-group">
+            <label for="eposta">E-posta Adresiniz</label>
+            <input type="email" id="eposta" required placeholder="ornek@mail.com">
+          </div>
+          <div class="form-group">
+            <label for="telefon">Telefon Numaranız</label>
+            <input type="tel" id="telefon" required placeholder="05X XXX XX XX">
+          </div>
+          <div class="form-group">
+            <label for="konu">Konu</label>
+            <select id="konu">
+              <option>Koleksiyon Ürün Siparişi</option>
+              <option>Özel Tasarım &amp; Kafe/Restoran Üretimi</option>
+              <option>Eğitimler Hakkında Bilgi (Kayıtlar Eğitimler Sayfasındadır)</option>
+              <option>Diğer</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="mesaj">Mesajınız</label>
+            <textarea id="mesaj" rows="4" required placeholder="Mesajınızı buraya yazabilirsiniz..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-brown" style="width:100%;">Mesajı Gönder</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>NİDSON</h3>
+          <p>Songül Aktürk ve Nida Topcu tarafından kurulan, doğal kil ve el işçiliğini merkeze alan bağımsız seramik tasarım ve eğitim atölyesi.</p>
+        </div>
+        <div>
+          <h3>Sayfalar</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Ana Sayfa</a></li>
+            <li><a href="hakkimizda.html">Hakkımızda</a></li>
+            <li><a href="egitimler.html">Eğitimler (Kayıt)</a></li>
+            <li><a href="koleksiyon.html">Koleksiyon</a></li>
+            <li><a href="iletisim.html">İletişim</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Atölye Saatleri</h3>
+          <p>Salı – Pazar: 10:00 – 19:00</p>
+          <p>Pazartesi: Fırın &amp; Sırlama Günü</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2026 NİDSON Seramik Atölyesi. Tüm hakları saklıdır.
+      </div>
+    </div>
+  </footer>
+<script src="lightbox.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eğitimler &amp; Kayıt | NİDSON Seramik Atölyesi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="container navbar">
+      <a href="index.html" class="brand-logo">NİDSON <span>SERAMİK ATÖLYESİ</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Ana Sayfa</a></li>
+        <li><a href="hakkimizda.html">Hakkımızda</a></li>
+        <li><a href="egitimler.html" class="active">Eğitimler</a></li>
+        <li><a href="koleksiyon.html">Koleksiyon</a></li>
+        <li><a href="iletisim.html">İletişim</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <h1>Eğitimler &amp; Atölye Kayıtları</h1>
+        <p>Atölye çalışmalarımıza katılmak için programlarımızı inceleyebilir ve sayfanın altındaki kayıt formundan yerinizi ayırtabilirsiniz.</p>
+      </div>
+    </section>
+
+    <section class="section container">
+      <div class="grid-3">
+        <div class="card">
+          <img src="Daltı.jpg" alt="Torna tanışma atölyesi">
+          <div class="card-body">
+            <span class="card-badge">Tek Günlük • 3 Saat</span>
+            <h3 class="card-title">Torna Tanışma Atölyesi</h3>
+            <p class="card-text">Çömlekçi tornasında 2 adet vazo formu çalışılır. Çamur, doğal yeşil/bej sır ve fırınlama dahildir.</p>
+            <div class="card-footer">
+              <span class="price">1.450 ₺</span>
+              <a href="#kayit-formu" class="btn btn-primary">Kayıt Oluştur</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="Dyedi.jpg" alt="Kupa ve tabak yapımı">
+          <div class="card-body">
+            <span class="card-badge">Tek Günlük • 2.5 Saat</span>
+            <h3 class="card-title">Kupa &amp; Sunum Tabağı</h3>
+            <p class="card-text">Plaka ve çimdikleme teknikleriyle kendi kahve kupanızı ve tabağınızı şekillendirip sıraltı boyama yapın.</p>
+            <div class="card-footer">
+              <span class="price">1.200 ₺</span>
+              <a href="#kayit-formu" class="btn btn-primary">Kayıt Oluştur</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="Dsekiz.jpg" alt="Aylık seramik kursu">
+          <div class="card-body">
+            <span class="card-badge">4 Hafta • Haftada 3 Saat</span>
+            <h3 class="card-title">Aylık Temel Seramik Eğitimi</h3>
+            <p class="card-text">Hem elle şekillendirme hem torna tekniklerini kapsayan, kendi sofra takımınızı ürettiğiniz 4 haftalık kurs.</p>
+            <div class="card-footer">
+              <span class="price">4.800 ₺</span>
+              <a href="#kayit-formu" class="btn btn-primary">Kayıt Oluştur</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div style="margin-top: 4rem;">
+        <div class="section-header">
+          <h2>Haftalık Eğitim Takvimi</h2>
+          <p>Her atölye grubu birebir ilgi için en fazla 6 katılımcı ile sınırlıdır.</p>
+        </div>
+        <table class="schedule-table">
+          <thead>
+            <tr>
+              <th>Gün</th>
+              <th>Saat</th>
+              <th>Eğitim Programı</th>
+              <th>Kontenjan</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Çarşamba</td>
+              <td>18:30 – 21:00</td>
+              <td>Kupa &amp; Sunum Tabağı</td>
+              <td>3 Kişi Müsait</td>
+            </tr>
+            <tr>
+              <td>Cumartesi</td>
+              <td>11:00 – 14:00</td>
+              <td>Torna Tanışma Atölyesi</td>
+              <td>2 Kişi Müsait</td>
+            </tr>
+            <tr>
+              <td>Pazar</td>
+              <td>14:00 – 17:00</td>
+              <td>Aylık Temel Seramik Eğitimi</td>
+              <td>4 Kişi Müsait</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div id="kayit-formu" style="margin-top: 4rem; max-width: 700px; margin-left: auto; margin-right: auto;">
+        <div class="section-header">
+          <h2>Atölye Kayıt Formu</h2>
+          <p>Kayıt oluşturmak için bilgilerinizi doldurun; eğitmenlerimiz Songül Aktürk veya Nida Topcu en kısa sürede dönüş yapacaktır.</p>
+        </div>
+        <form class="form-box" onsubmit="event.preventDefault(); alert('NİDSON Seramik Atölyesi ön kaydınız başarıyla oluşturuldu! En kısa sürede sizinle iletişime geçeceğiz.'); this.reset();">
+          <div class="form-group">
+            <label for="ad">Adınız Soyadınız</label>
+            <input type="text" id="ad" required placeholder="Örn: Zeynep Kaya">
+          </div>
+          <div class="form-group">
+            <label for="tel">Telefon Numaranız</label>
+            <input type="tel" id="tel" required placeholder="05XX XXX XX XX">
+          </div>
+          <div class="form-group">
+            <label for="eposta">E-posta Adresiniz</label>
+            <input type="email" id="eposta" required placeholder="ornek@mail.com">
+          </div>
+          <div class="form-group">
+            <label for="program">Katılmak İstediğiniz Eğitim</label>
+            <select id="program">
+              <option>Torna Tanışma Atölyesi – Cumartesi (1.450 ₺)</option>
+              <option>Kupa &amp; Sunum Tabağı – Çarşamba (1.200 ₺)</option>
+              <option>Aylık Temel Seramik Eğitimi – Pazar (4.800 ₺)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="kisi">Katılımcı Sayısı</label>
+            <input type="number" id="kisi" min="1" max="6" value="1">
+          </div>
+          <div class="form-group">
+            <label for="not">Eklemek İstediğiniz Not (İsteğe bağlı)</label>
+            <textarea id="not" rows="3" placeholder="Tercih ettiğiniz tarih veya özel bir notunuz varsa belirtebilirsiniz..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;">Kaydı Tamamla</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>NİDSON</h3>
+          <p>Songül Aktürk ve Nida Topcu tarafından kurulan, doğal kil ve el işçiliğini merkeze alan bağımsız seramik tasarım ve eğitim atölyesi.</p>
+        </div>
+        <div>
+          <h3>Sayfalar</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Ana Sayfa</a></li>
+            <li><a href="hakkimizda.html">Hakkımızda</a></li>
+            <li><a href="egitimler.html">Eğitimler (Kayıt)</a></li>
+            <li><a href="koleksiyon.html">Koleksiyon</a></li>
+            <li><a href="iletisim.html">İletişim</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Atölye Saatleri</h3>
+          <p>Salı – Pazar: 10:00 – 19:00</p>
+          <p>Pazartesi: Fırın &amp; Sırlama Günü</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2026 NİDSON Seramik Atölyesi. Tüm hakları saklıdır.
+      </div>
+    </div>
+  </footer>
+<!-- Fotoğraf Büyütme Ekranı (Lightbox) -->
+<div id="resimModal" class="modal-kapsayici" onclick="modalKapat()">
+    <span class="modal-kapat">&times;</span>
+    <img class="modal-resim" id="buyukResim">
+</div>
+<script>
+    const modal = document.getElementById("resimModal");
+    const buyukResim = document.getElementById("buyukResim");
+
+    // Sayfadaki tüm fotoğraflara tıklama özelliği ekler
+    document.querySelectorAll("img").forEach(resim => {
+        resim.addEventListener("click", function() {
+            // Eğer tıklanan resim zaten büyütülmüş resim değilse aç
+            if (this.id !== "buyukResim") {
+                modal.style.display = "flex";
+                buyukResim.src = this.src;
+            }
+        });
+    });
+
+    // Kapatma fonksiyonu
+    function modalKapat() {
+        modal.style.display = "none";
+    }
+</script>
+<script src="lightbox.js"></script>
+
+</body>
+</html>
